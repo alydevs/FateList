@@ -1,5 +1,7 @@
 return {
   version = 0;
   enabled = true;
-  message = 'Hello World!';
+  keybind = 'Gift';
+  force = false;
+  ignoreUnlock = false;
 }
