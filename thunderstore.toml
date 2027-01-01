@@ -2,7 +2,7 @@
 schemaVersion = "0.0.1"
 
 [package]
-namespace = "alydev"
+namespace = "alydevs"
 name = "FateList"
 versionNumber = "1.0.0"
 description = "Open Fate list anywhere"

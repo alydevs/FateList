@@ -1,5 +1,5 @@
 {
-  "namespace": "alydev",
+  "namespace": "alydevs",
   "name": "FateList",
   "description": "Open Fate list anywhere",
   "version_number": "1.0.0",
@@ -11,6 +11,6 @@
     "SGG_Modding-SJSON-1.0.3",
     "SGG_Modding-ModUtil-4.0.1"
   ],
-  "website_url": "https://github.com/alydev/FateList",
-  "FullName": "alydev-FateList"
+  "website_url": "https://github.com/alydevs/FateList",
+  "FullName": "alydevs-FateList"
 }
