@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-01-01
+
 ### Added
 
 - Icon
@@ -21,5 +23,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Feature: open fate list with semi-configurable keybind (default: Gift)
 
-[unreleased]: https://github.com/alydevs/FateList/compare/1.0.0...HEAD
+[unreleased]: https://github.com/alydevs/FateList/compare/1.0.1...HEAD
+[1.0.1]: https://github.com/alydevs/FateList/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/alydevs/FateList/compare/06ee2bafce229c01c24b49a65d70f3826d27cfce...1.0.0
