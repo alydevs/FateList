@@ -4,7 +4,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "alydevs"
 name = "FateList"
-versionNumber = "1.0.0"
+versionNumber = "1.0.1"
 description = "Open Fate list anywhere"
 # You must include a source code repository link. Your mod may be taken down if you do not and there are security concerns or issues with it.
 websiteUrl = "https://github.com/alydevs/FateList"

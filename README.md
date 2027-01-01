@@ -2,6 +2,10 @@
 
 Hades II mod that lets you open the Fated List of Minor Prophecies from elsewhere (like, on a run)
 
+Thunderstore: https://thunderstore.io/c/hades-ii/p/alydevs/FateList/
+
+Discussion: https://discord.com/channels/667753182608359424/1588581929471713482/1588581929471713482
+
 ## Install
 
 To install the mod, follow these simple steps:

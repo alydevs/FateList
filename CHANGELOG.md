@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Icon
+
+### Fixed
+
+- Adjust logic for Compel/other special states where the fate list shouldn't be opened
+
 ## [1.0.0] - 2027-01-01
 
 ### Added
